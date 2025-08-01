@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: fixed;
+    background-color: rgb(9, 9, 9);
+    color: rgb(82, 82, 82);
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+
+}
+
+.maindiv{
+    padding: 5rem;
+    padding-top:2rem;
+    margin: 10%;
+    background-color: white;
+   
+}
+
+input{
+    padding: 5px;
+    margin: 10px;
+
+}
+ /* span{
+    margin-top: 5px;
+ } */
+p{
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+button{
+    padding: 10px;
+    border-style: none;
+    background-color:rgb(205, 205, 206) ;
+}
+button:hover{
+    background-color: rgb(173, 172, 171);
+    cursor: pointer;
+}
